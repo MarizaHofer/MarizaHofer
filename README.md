@@ -1,8 +1,4 @@
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=39FF14&center=true&vCenter=true&width=700&lines=%3E+whoami;Mariza+Hofer;Clinic+and+sports+nutrition+technician;Building+Grok+automations+as+productivity+infrastructure" alt="Typing intro" />
-
-</div>
+<p align="center"><img src="./banner.svg" alt="mariza@grok:~$ whoami" width="100%" /></p>
 
 ```bash
 mariza@grok:~$ cat about.txt
@@ -53,6 +49,3 @@ mariza@grok:~$ ./status --now
 [ OK ] building with grok
 ```
 
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=MarizaHofer&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39FF14&icon_color=00FFFF&text_color=c9d1d9" alt="GitHub stats" />
-</div>

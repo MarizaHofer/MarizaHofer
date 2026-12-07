@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230">
+  <defs>
+    <filter id="g" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="bd" x1="0" x2="1"><stop offset="0" stop-color="#39FF14"/><stop offset="1" stop-color="#00FFFF"/></linearGradient>
+    <style>
+      text{font-family:'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace}
+      .p{fill:#39FF14} .c{fill:#00FFFF} .d{fill:#8b949e}
+      .cur{animation:b 1s steps(1) infinite 2.6s;opacity:0}
+      @keyframes f{to{opacity:1}} @keyframes b{0%{opacity:1}50%{opacity:0}}
+    </style>
+  </defs>
+  <rect x="2" y="2" width="896" height="226" rx="14" fill="#0b0f14" stroke="url(#bd)" stroke-width="2"/>
+  <circle cx="28" cy="24" r="6" fill="#ff5f56"/><circle cx="48" cy="24" r="6" fill="#ffbd2e"/><circle cx="68" cy="24" r="6" fill="#27c93f"/>
+  <text x="450" y="29" text-anchor="middle" font-size="13" class="d">mariza@grok: ~</text>
+  <g filter="url(#g)" font-size="22">
+    <text x="30" y="78"><tspan class="p">$</tspan><tspan class="c"> whoami</tspan></text>
+    <text x="30" y="112" font-size="34" font-weight="700" class="p">Mariza Hofer</text>
+    <text x="30" y="148" class="c">Clinic and sports nutrition technician</text>
+    <text x="30" y="186" font-size="19" class="p">&gt; building Grok automations as productivity infrastructure<tspan class="cur">_</tspan></text>
+  </g>
+</svg>

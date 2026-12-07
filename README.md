@@ -1,51 +1,32 @@
-<p align="center"><img src="./banner.svg" alt="mariza@grok:~$ whoami" width="100%" /></p>
+<p align="center"><img src="./banner.svg" width="830" alt="Mariza Hofer, Solo e-commerce founder · dropshipping &amp; fulfilment. I build Grok automations that run my store from checkout to doorstep." /></p>
 
-```bash
-mariza@grok:~$ cat about.txt
-```
+<p align="center"><a href="https://marizahofer.myshopify.com"><img src="./ic-shop.svg" width="52" alt="Shop" /></a> <a href="https://marizahofer.com"><img src="./ic-website.svg" width="52" alt="Website" /></a> <a href="https://x.com/marizahofer"><img src="./ic-x.svg" width="52" alt="X" /></a> <a href="https://linktr.ee/marizahofer"><img src="./ic-linktree.svg" width="52" alt="Linktree" /></a></p>
 
-```yaml
-name:     Mariza Hofer
-title:    Clinic and sports nutrition technician
-role:     Solo creator-entrepreneur
-builds:   Grok automations as productivity infrastructure for my business
-stack:
-  - Shopify store automation
-  - Supliful supplement order fulfilment pipelines
-  - Substack publishing workflows
-  - Coaching program tooling (Metabolic Sculpt)
-focus:    [automation, grok, shopify, productivity]
-```
+<p align="center"><img src="./h-about.svg" width="830" alt="About" /></p>
 
-```bash
-mariza@grok:~$ ls ./grok-builds
-```
+<p align="center"><img src="./about-card.svg" width="760" alt="I run a lean, solo e-commerce business built on dropshipping and print-on-demand, so I hold no inventory and nothing sits in a warehouse. Grok agents handle my e-commerce operations: they keep listings in sync, route orders to fulfilment partners and take the manual busywork off my plate." /></p>
 
-| build | what it does |
-|---|---|
-| `shopify-ops` | Grok agents that keep my Shopify store's products, listings and store admin moving without manual busywork |
-| `fulfilment-pipeline` | Supliful supplement orders flowing from checkout to fulfilment with automated checks along the way |
-| `publish-flow` | Substack publishing workflows that turn research notes into newsletters and podcast episodes |
-| `coaching-stack` | Tooling for coaching programs like Metabolic Sculpt: plans, trackers and client-facing material |
-| `agent-team` | A team of specialised Grok agents for marketing, admin, scheduling and design, run as one solo business |
+<p align="center"><img src="./tags.svg" width="830" alt="dropshipping, fulfilment, ecommerce, grok, automation" /></p>
 
-> Philosophy: a solo creator-entrepreneur can run like a full team when automation is treated as infrastructure, not as a side project.
+<p align="center"><img src="./h-builds.svg" width="830" alt="What I build with Grok" /></p>
 
-```bash
-mariza@grok:~$ ls ./links
-```
+<p align="center"><img src="./build-store-ops.svg" width="700" alt="store-ops: Product listings, pricing and store admin kept in sync automatically." /></p>
 
-<p align="left">
-  <a href="https://marizahofer.com"><img src="https://img.shields.io/badge/website-marizahofer.com-0d1117?style=for-the-badge&logo=googlechrome&logoColor=00FFFF&labelColor=0d1117&color=0d1117" /></a>
-  <a href="https://marizahofer.substack.com"><img src="https://img.shields.io/badge/substack-newsletter-0d1117?style=for-the-badge&logo=substack&logoColor=9D5CFF&labelColor=0d1117&color=0d1117" /></a>
-  <a href="https://www.youtube.com/@marizahofercoach"><img src="https://img.shields.io/badge/youtube-@marizahofercoach-0d1117?style=for-the-badge&logo=youtube&logoColor=00FFFF&labelColor=0d1117&color=0d1117" /></a>
-  <a href="https://x.com/marizahofer"><img src="https://img.shields.io/badge/x-@marizahofer-0d1117?style=for-the-badge&logo=x&logoColor=9D5CFF&labelColor=0d1117&color=0d1117" /></a>
-  <a href="https://marizahofer.myshopify.com"><img src="https://img.shields.io/badge/shop-shopify-0d1117?style=for-the-badge&logo=shopify&logoColor=00FFFF&labelColor=0d1117&color=0d1117" /></a>
+<p align="center"><img src="./build-fulfilment-pipeline.svg" width="700" alt="fulfilment-pipeline: Orders flow from checkout to fulfilment partners, with automated checks along the way." /></p>
+
+<p align="center"><img src="./build-print-on-demand.svg" width="700" alt="print-on-demand: Gym wear merch made and shipped per order, with zero stock." /></p>
+
+<p align="center"><img src="./build-agent-team.svg" width="700" alt="agent-team: A small team of specialised Grok agents running operations, admin and design as one business." /></p>
+
+<p align="center"><img src="./quote-card.svg" width="760" alt="A solo founder can ship like a full team when fulfilment runs on automation." /></p>
+
+<p align="center"><img src="./h-links.svg" width="830" alt="Find me" /></p>
+
+<p align="center">
+<a href="https://marizahofer.myshopify.com"><img src="./btn-shop.svg" width="620" alt="Shop: Official store" /></a><br>
+<a href="https://marizahofer.com"><img src="./btn-website.svg" width="620" alt="Website: marizahofer.com" /></a><br>
+<a href="https://x.com/marizahofer"><img src="./btn-x.svg" width="620" alt="X: @marizahofer" /></a><br>
+<a href="https://linktr.ee/marizahofer"><img src="./btn-linktree.svg" width="620" alt="Linktree: All my links in one place" /></a><br>
 </p>
 
-```bash
-mariza@grok:~$ ./status --now
-[ OK ] automations running
-[ OK ] building with grok
-```
-
+<p align="center"><img src="./footer.svg" width="830" alt="Always building. Always automating." /></p>

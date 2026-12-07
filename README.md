@@ -37,9 +37,9 @@ mariza@grok:~$ ls ./links
 
 <p align="left">
   <a href="https://marizahofer.com"><img src="https://img.shields.io/badge/website-marizahofer.com-0d1117?style=for-the-badge&logo=googlechrome&logoColor=00FFFF&labelColor=0d1117&color=0d1117" /></a>
-  <a href="https://marizahofer.substack.com"><img src="https://img.shields.io/badge/substack-newsletter-0d1117?style=for-the-badge&logo=substack&logoColor=39FF14&labelColor=0d1117&color=0d1117" /></a>
+  <a href="https://marizahofer.substack.com"><img src="https://img.shields.io/badge/substack-newsletter-0d1117?style=for-the-badge&logo=substack&logoColor=9D5CFF&labelColor=0d1117&color=0d1117" /></a>
   <a href="https://www.youtube.com/@marizahofercoach"><img src="https://img.shields.io/badge/youtube-@marizahofercoach-0d1117?style=for-the-badge&logo=youtube&logoColor=00FFFF&labelColor=0d1117&color=0d1117" /></a>
-  <a href="https://x.com/marizahofer"><img src="https://img.shields.io/badge/x-@marizahofer-0d1117?style=for-the-badge&logo=x&logoColor=39FF14&labelColor=0d1117&color=0d1117" /></a>
+  <a href="https://x.com/marizahofer"><img src="https://img.shields.io/badge/x-@marizahofer-0d1117?style=for-the-badge&logo=x&logoColor=9D5CFF&labelColor=0d1117&color=0d1117" /></a>
   <a href="https://marizahofer.myshopify.com"><img src="https://img.shields.io/badge/shop-shopify-0d1117?style=for-the-badge&logo=shopify&logoColor=00FFFF&labelColor=0d1117&color=0d1117" /></a>
 </p>
 

@@ -18,6 +18,8 @@
 
 <p align="center"><img src="./build-agent-team.svg" width="700" alt="agent-team: A small team of specialised Grok agents running operations, admin and design as one business." /></p>
 
+<p align="center"><a href="https://github.com/MarizaHofer/solo-founder-grok-agent-team"><b>See how I run my business with a team of Grok agents →</b></a></p>
+
 <p align="center"><img src="./quote-card.svg" width="760" alt="A solo founder can ship like a full team when fulfilment runs on automation." /></p>
 
 <p align="center"><img src="./h-links.svg" width="830" alt="Find me" /></p>

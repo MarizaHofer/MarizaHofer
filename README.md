@@ -18,6 +18,10 @@
 
 <p align="center"><img src="./build-agent-team.svg" width="700" alt="agent-team: A small team of specialised Grok agents running operations, admin and design as one business." /></p>
 
+<p align="center"><a href="https://discord.gg/jS7VrQX7HP"><img src="./build-community-server.svg" width="700" alt="community-server: My AI agent Bossy runs as Manager and Mod on my Boss Lady Gym Wear Discord server, with free and paid member lounges so fans can become paying supporters." /></a></p>
+
+<p align="center"><a href="https://discord.gg/jS7VrQX7HP"><b>Join the Boss Lady Gym Wear Discord →</b></a></p>
+
 <p align="center"><a href="https://github.com/MarizaHofer/solo-founder-grok-agent-team"><b>See how I run my business with a team of Grok agents →</b></a></p>
 
 <p align="center"><img src="./quote-card.svg" width="760" alt="A solo founder can ship like a full team when fulfilment runs on automation." /></p>

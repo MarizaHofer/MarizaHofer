@@ -36,3 +36,5 @@
 </p>
 
 <p align="center"><img src="./footer.svg" width="830" alt="Always building. Always automating." /></p>
+
+<p align="center"><sub>© Mariza Hofer. All rights reserved.</sub></p>
